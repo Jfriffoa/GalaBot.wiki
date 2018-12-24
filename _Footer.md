@@ -1,0 +1,1 @@
+Wiki made by [Pencho](https://github.com/Jfriffoa/). (C) 2018
